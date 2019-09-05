@@ -4,7 +4,7 @@ Harvestman is a program for extracting informative features from genomic sequenc
 
 ## VCF Pre-Processing (spin)
 
-Harvestman needs to pre-process input VCF files into a special binary format for faster feature selection. This step requires selection of a reference genome, well-formatted VCF files, and a list of labels for every sample in the VCF file.
+Harvestman needs to pre-process input VCF files into a special binary format for faster feature selection. This step requires selection of a reference genome, one or more well-formatted VCF files, and a list of labels for every sample in the VCF file.
 
 ## Feature selection (train)
 
